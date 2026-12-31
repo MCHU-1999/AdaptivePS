@@ -6,7 +6,7 @@ from run_baseline import run_baseline
 
 
 # CONST
-MY_STORAGE = "/tudelft.net/staff-umbrella/Deep3D/mingchiehhu"
+ROOT_STORAGE = "/tudelft.net/staff-umbrella/Deep3D/mingchiehhu"
 BD_NUM = [
     0, 6, 9, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 28, 29, 43, 44, 46
 ]
@@ -14,7 +14,7 @@ BD_SCENES = [
     # DTU Building Datasets
     {
         "exp_name": f"scan{scan_num}",
-        "data_path": f"{MY_STORAGE}/DTU_ALL/Building/scan{scan_num}",
+        "data_path": f"{ROOT_STORAGE}/DTU_ALL/Building/scan{scan_num}",
         "bldg_prompt": "houses/buildings",
         "bldg_mask_mode": "squash",
     } for scan_num in BD_NUM

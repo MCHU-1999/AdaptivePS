@@ -23,12 +23,12 @@ from run_baseline import run_baseline
 # =================================================================
 
 # CONST
-MY_STORAGE = "/tudelft.net/staff-umbrella/Deep3D/mingchiehhu"
+PEXELS_STORAGE = "/tudelft.net/staff-umbrella/Deep3D/mingchiehhu/Pexels"
 SCENES = [
     # Pexels Datasets
     {
         "exp_name": "church-cadeby",
-        "data_path": f"{MY_STORAGE}/Pexels/church-cadeby",
+        "data_path": f"{PEXELS_STORAGE}/church-cadeby",
         "bldg_prompt": "that stone masonry church building",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["ground", "grass"],
@@ -37,7 +37,7 @@ SCENES = [
     },
     {
         "exp_name": "church-chesterfield",
-        "data_path": f"{MY_STORAGE}/Pexels/church-chesterfield",
+        "data_path": f"{PEXELS_STORAGE}/church-chesterfield",
         "bldg_prompt": "the red building with a spire in center of frame",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["grass", "road", "pavement"],
@@ -46,7 +46,7 @@ SCENES = [
     },
     {
         "exp_name": "killingbeck-cemetery",
-        "data_path": f"{MY_STORAGE}/Pexels/killingbeck-cemetery",
+        "data_path": f"{PEXELS_STORAGE}/killingbeck-cemetery",
         "bldg_prompt": "that stone masonry church building",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["ground", "grass", "road"],
@@ -55,7 +55,7 @@ SCENES = [
     },
     {
         "exp_name": "moskee-haarlem",
-        "data_path": f"{MY_STORAGE}/Pexels/moskee-haarlem",
+        "data_path": f"{PEXELS_STORAGE}/moskee-haarlem",
         "bldg_prompt": "that building in the center of frame",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["water", "grass"],
@@ -64,7 +64,7 @@ SCENES = [
     },
     {
         "exp_name": "tower-court",
-        "data_path": f"{MY_STORAGE}/Pexels/tower-court",
+        "data_path": f"{PEXELS_STORAGE}/tower-court",
         "bldg_prompt": "that building with clock-tower",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["ground", "road", "pavement"],
@@ -73,7 +73,7 @@ SCENES = [
     },
     {
         "exp_name": "wotrubakirche",
-        "data_path": f"{MY_STORAGE}/Pexels/wotrubakirche",
+        "data_path": f"{PEXELS_STORAGE}/wotrubakirche",
         "bldg_prompt": "the modernism concrete building",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["grass", "road", "pavement"],
@@ -82,7 +82,7 @@ SCENES = [
     },
     {
         "exp_name": "elbphilharmonie",
-        "data_path": f"{MY_STORAGE}/Pexels/elbphilharmonie",
+        "data_path": f"{PEXELS_STORAGE}/elbphilharmonie",
         "bldg_prompt": "Elbphilharmonie, that modernism red-brick and glass building",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["water", "road", "pavement"],
@@ -91,7 +91,7 @@ SCENES = [
     },
     {
         "exp_name": "krasna-horka-castle",
-        "data_path": f"{MY_STORAGE}/Pexels/krasna-horka-castle",
+        "data_path": f"{PEXELS_STORAGE}/krasna-horka-castle",
         "bldg_prompt": "that castle building",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["ground", "grass", "pavement"],
@@ -100,7 +100,7 @@ SCENES = [
     },
     {
         "exp_name": "clocktower",
-        "data_path": f"{MY_STORAGE}/Pexels/clocktower",
+        "data_path": f"{PEXELS_STORAGE}/clocktower",
         "bldg_prompt": "that clocktower",
         "bldg_mask_mode": "biggest",
         "gnd_prompt": ["ground", "pavement"],
